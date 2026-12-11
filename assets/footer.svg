@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120"><defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#B8860B"/><stop offset=".5" stop-color="#F7D774"/><stop offset="1" stop-color="#C9971C"/>
+</linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0B0B10"/><stop offset="1" stop-color="#16130A"/>
+</linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#15151C"/><stop offset="1" stop-color="#0E0E13"/>
+</linearGradient>
+</defs><style>.wv{stroke-dasharray:1400;stroke-dashoffset:1400;animation:dr 3s ease-out forwards}@keyframes dr{to{stroke-dashoffset:0}}</style>
+<rect width="1200" height="120" rx="22" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="118" rx="21" fill="none" stroke="url(#gold)" stroke-opacity=".4"/>
+<path d="M0 80 Q300 40 600 80 T1200 80" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".35" class="wv"/>
+<text x="600" y="58" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:24px;font-weight:700" fill="url(#gold)">Thanks for visiting!</text>
+<text x="600" y="90" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:16px" fill="#9A8F70">Let's build something great together</text>
+</svg>

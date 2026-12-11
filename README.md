@@ -1,51 +1,41 @@
-<h1 align="center">Hi, I'm A'zamjon 👋</h1>
-<h3 align="center">Software Engineering Student · Python & C++ · Video Editor</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://t.me/zerikisht_bot"><img src="https://img.shields.io/badge/Play-Zerikish%20Time-F5C542?style=for-the-badge&logo=telegram&logoColor=white" alt="Zerikish Time"></a>
-  <a href="https://github.com/ahadjanovazamjon"><img src="https://komarev.com/ghpvc/?username=ahadjanovazamjon&style=for-the-badge&color=F5C542&label=Profile+views" alt="Profile views"></a>
-</p>
+<img src="./assets/hero.svg" width="100%" alt="A'zamjon Axadjonov">
 
----
-
-### 🧑‍💻 About me
-- 🎓 Studying **Software Engineering** in Uzbekistan
-- 🎮 Building **Zerikish Time**, a Telegram Mini App with multiplayer games and AI bots
-- 🎬 Editing videos in my free time
-- 🌱 Learning more about backend development and game AI
-- 💬 Ask me about **Python, C++, PHP, Telegram bots**
-
-### 🛠 Tech stack
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot API">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-</p>
-
-### 🚀 Featured projects
-
-| Project | Description | Stack |
-|---|---|---|
-| 🎮 **[Zerikish Time](https://github.com/ahadjanovazamjon/Zerikisht_bot-)** | Telegram Mini App game platform: chess, checkers, Durak and 108 card games. PvP with friends, ranking, skins and AI bots (Monte-Carlo search) with 3 difficulty levels. [Try it →](https://t.me/zerikisht_bot) | PHP · JS · SQLite |
-| 🌐 **[Portfolio](https://github.com/ahadjanovazamjon/Portfolio)** | My personal portfolio website | HTML · CSS |
-
-### 📊 GitHub stats
+<img src="./assets/typing.svg" width="80%" alt="What I do">
 
 <p>
-  <img src="https://streak-stats.demolab.com/?user=ahadjanovazamjon&theme=tokyonight&hide_border=true" alt="GitHub streak">
+  <a href="https://t.me/ahadjanov1"><img src="https://img.shields.io/badge/Telegram-ahadjanov1-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B0B10" alt="Telegram"></a>
+  <a href="mailto:ahadjanovazamjon010203@gmail.com"><img src="https://img.shields.io/badge/Gmail-Write%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0B10" alt="Gmail"></a>
+  <a href="tel:+998888263777"><img src="https://img.shields.io/badge/Phone-+998%2088%20826%2037%2077-25D366?style=for-the-badge&logo=phone&logoColor=white&labelColor=0B0B10" alt="Phone"></a>
+  <a href="https://t.me/zerikisht_bot"><img src="https://img.shields.io/badge/Play-Zerikish%20Time-F5C542?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B0B10" alt="Zerikish Time"></a>
 </p>
 
-### 📫 Contact
-<p>
-  <a href="https://t.me/ahadjanov1"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="tel:+998888263777"><img src="https://img.shields.io/badge/Phone-+998%2088%20826%2037%2077-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"></a>
-  <a href="mailto:ahadjanovazamjon010203@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+<img src="https://komarev.com/ghpvc/?username=ahadjanovazamjon&style=flat-square&color=C9971C&label=PROFILE+VIEWS" alt="Profile views">
 
-<p align="center"><i>⭐ If you like my projects, give them a star!</i></p>
+<br><br>
+
+<img src="./assets/title-about.svg" width="100%" alt="About me">
+<img src="./assets/about.svg" width="100%" alt="About me details">
+
+<img src="./assets/title-stack.svg" width="100%" alt="Tech stack">
+<img src="./assets/stack.svg" width="100%" alt="Python, C++, PHP, JavaScript, HTML5, CSS3, SQLite, Telegram, Git, GitHub">
+
+<img src="./assets/title-projects.svg" width="100%" alt="Projects">
+
+<table>
+  <tr>
+    <td><a href="https://github.com/ahadjanovazamjon/Zerikisht_bot-"><img src="./assets/project-1.svg" width="100%" alt="Zerikish Time"></a></td>
+    <td><a href="https://github.com/ahadjanovazamjon/Portfolio"><img src="./assets/project-2.svg" width="100%" alt="Portfolio"></a></td>
+  </tr>
+</table>
+
+<img src="./assets/title-stats.svg" width="100%" alt="Statistics">
+
+<img src="https://streak-stats.demolab.com/?user=ahadjanovazamjon&theme=dark&background=0E0E13&border=2A2618&ring=F7D774&fire=F7D774&currStreakLabel=F7D774&sideLabels=D8D2C0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9A8F70&hide_border=false" width="60%" alt="GitHub streak">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahadjanovazamjon&bg_color=0E0E13&color=D8D2C0&line=F7D774&point=FFFFFF&area=true&area_color=C9971C&hide_border=true" width="100%" alt="Activity graph">
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting">
+
+</div>

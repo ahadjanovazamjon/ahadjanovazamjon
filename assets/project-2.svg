@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="290" viewBox="0 0 480 290"><defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#B8860B"/><stop offset=".5" stop-color="#F7D774"/><stop offset="1" stop-color="#C9971C"/>
+</linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0B0B10"/><stop offset="1" stop-color="#16130A"/>
+</linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#15151C"/><stop offset="1" stop-color="#0E0E13"/>
+</linearGradient>
+</defs><style></style>
+<rect width="480" height="290" rx="18" fill="url(#card)" stroke="#2A2618"/>
+<rect width="480" height="4" rx="2" fill="url(#gold)"/>
+<rect x="34" y="34" width="40" height="40" rx="10" fill="#1A1710" stroke="url(#gold)"/>
+<path d="M46 46h16v16H46z" fill="none" stroke="#F7D774" stroke-width="2"/>
+<text x="90" y="64" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:26px;font-weight:800" fill="url(#gold)">Portfolio</text>
+<text x="446" y="64" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:22px" fill="#6B6450">↗</text>
+<text x="34" y="120" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:18px" fill="#BDB7A6">My personal portfolio website</text><text x="34" y="148" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:18px" fill="#BDB7A6">with projects and contact info.</text><rect x="34" y="226" width="64" height="30" rx="15" fill="#1A1710" stroke="#4A4024"/><text x="66" y="246" text-anchor="middle" style="font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;font-size:14px" fill="#F7D774">HTML</text><rect x="108.0" y="226" width="54" height="30" rx="15" fill="#1A1710" stroke="#4A4024"/><text x="135" y="246" text-anchor="middle" style="font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;font-size:14px" fill="#F7D774">CSS</text></svg>
