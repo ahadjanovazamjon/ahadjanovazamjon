@@ -43,7 +43,7 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahadjanovazamjon&bg_color=111827&color=8B949E&line=60A5FA&point=A78BFA&area=true&area_color=60A5FA&hide_border=true" width="100%" alt="Contribution graph">
 
 <img src="./assets/t-connect.svg" width="100%" alt="05 Connect">
-<img src="./assets/connect.svg" width="100%" alt="Telegram @ahadjanov1, Email ahadjanovazamjon010203@gmail.com, Phone +998 88 826 37 77">
+<img src="./assets/connect.svg" width="100%" alt="Telegram @ahadjanov1, Email ahadjanovazamjon010203@gmail.com">
 
 <br><br>
 
